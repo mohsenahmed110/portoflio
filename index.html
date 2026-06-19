@@ -18,10 +18,10 @@
       --ember:      #8b3a1a;
       --divider:    rgba(200,146,42,0.25);
     }
-
+ 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-
+ 
     body {
       background: var(--cream);
       color: var(--ink);
@@ -31,12 +31,12 @@
       overflow-x: hidden;
       transition: font-family 0.3s;
     }
-
+ 
     html[lang="ar"] body {
       font-family: 'Noto Naskh Arabic', serif;
       font-weight: 400;
     }
-
+ 
     /* ── LANG TOGGLE ── */
     .lang-toggle {
       position: fixed;
@@ -50,12 +50,12 @@
       border: 1px solid var(--divider);
       overflow: hidden;
     }
-
+ 
     html[lang="ar"] .lang-toggle {
       left: 4rem;
       right: auto;
     }
-
+ 
     .lang-btn {
       padding: 0.45rem 1rem;
       font-size: 0.72rem;
@@ -68,13 +68,13 @@
       font-family: inherit;
       transition: background 0.2s, color 0.2s;
     }
-
+ 
     .lang-btn.active {
       background: var(--gold);
       color: var(--ink);
       font-weight: 500;
     }
-
+ 
     /* ── NAV ── */
     nav {
       position: fixed;
@@ -88,7 +88,7 @@
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--divider);
     }
-
+ 
     .nav-logo {
       font-family: 'Cormorant Garamond', serif;
       font-size: 1.05rem;
@@ -98,25 +98,25 @@
       color: var(--ink);
       text-decoration: none;
     }
-
+ 
     html[lang="ar"] .nav-logo {
       font-family: 'Noto Naskh Arabic', serif;
       letter-spacing: 0;
       font-size: 1.15rem;
     }
-
+ 
     .nav-links {
       display: flex;
       gap: 2.5rem;
       list-style: none;
       margin-right: 6rem;
     }
-
+ 
     html[lang="ar"] .nav-links {
       margin-right: 0;
       margin-left: 6rem;
     }
-
+ 
     .nav-links a {
       font-size: 0.78rem;
       letter-spacing: 0.12em;
@@ -125,15 +125,15 @@
       text-decoration: none;
       transition: color 0.2s;
     }
-
+ 
     html[lang="ar"] .nav-links a {
       font-size: 0.95rem;
       letter-spacing: 0;
       text-transform: none;
     }
-
+ 
     .nav-links a:hover { color: var(--gold); }
-
+ 
     /* ── HERO ── */
     .hero {
       min-height: 100vh;
@@ -145,7 +145,7 @@
       overflow: hidden;
       gap: 4rem;
     }
-
+ 
     .hero-bg {
       position: absolute;
       inset: 0;
@@ -155,11 +155,11 @@
         var(--cream);
       z-index: 0;
     }
-
+ 
     .hero-content { position: relative; z-index: 2; }
-
+ 
     html[lang="ar"] .hero-content { text-align: right; }
-
+ 
     .hero-eyebrow {
       font-size: 0.75rem;
       letter-spacing: 0.25em;
@@ -170,14 +170,14 @@
       align-items: center;
       gap: 1rem;
     }
-
+ 
     html[lang="ar"] .hero-eyebrow {
       flex-direction: row-reverse;
       letter-spacing: 0;
       font-size: 0.9rem;
       justify-content: flex-end;
     }
-
+ 
     .hero-eyebrow::before {
       content: '';
       display: block;
@@ -186,9 +186,9 @@
       background: var(--gold);
       flex-shrink: 0;
     }
-
+ 
     html[lang="ar"] .hero-eyebrow::before { display: none; }
-
+ 
     html[lang="ar"] .hero-eyebrow::after {
       content: '';
       display: block;
@@ -197,7 +197,7 @@
       background: var(--gold);
       flex-shrink: 0;
     }
-
+ 
     .hero-name {
       font-family: 'Cormorant Garamond', serif;
       font-size: clamp(3rem, 7vw, 6.5rem);
@@ -206,22 +206,22 @@
       color: var(--ink);
       margin-bottom: 1.8rem;
     }
-
+ 
     html[lang="ar"] .hero-name {
       font-family: 'Noto Naskh Arabic', serif;
       font-size: clamp(2.5rem, 5vw, 5rem);
       line-height: 1.2;
     }
-
+ 
     .hero-name em {
       font-style: italic;
       color: var(--gold);
     }
-
+ 
     html[lang="ar"] .hero-name em {
       font-style: normal;
     }
-
+ 
     .hero-sub {
       max-width: 460px;
       font-size: 1rem;
@@ -229,7 +229,7 @@
       line-height: 1.9;
       margin-bottom: 2.8rem;
     }
-
+ 
     .hero-cta {
       display: inline-flex;
       align-items: center;
@@ -243,15 +243,15 @@
       text-transform: uppercase;
       transition: background 0.25s, color 0.25s;
     }
-
+ 
     html[lang="ar"] .hero-cta {
       letter-spacing: 0;
       font-size: 0.95rem;
     }
-
+ 
     .hero-cta:hover { background: var(--gold); color: var(--ink); }
     .hero-cta svg { width: 15px; flex-shrink: 0; }
-
+ 
     /* ── CHEF PHOTO ── */
     .hero-photo-wrap {
       position: relative;
@@ -260,13 +260,13 @@
       justify-content: center;
       align-items: center;
     }
-
+ 
     .hero-photo-frame {
       position: relative;
       width: 420px;
       max-width: 100%;
     }
-
+ 
     /* Gold accent corner lines */
     .hero-photo-frame::before,
     .hero-photo-frame::after {
@@ -278,22 +278,22 @@
       border-style: solid;
       z-index: 3;
     }
-
+ 
     .hero-photo-frame::before {
       top: -14px; left: -14px;
       border-width: 2px 0 0 2px;
     }
-
+ 
     .hero-photo-frame::after {
       bottom: -14px; right: -14px;
       border-width: 0 2px 2px 0;
     }
-
+ 
     .hero-photo-inner {
       position: relative;
       overflow: hidden;
     }
-
+ 
     .hero-photo-inner::before,
     .hero-photo-inner::after {
       content: '';
@@ -304,17 +304,17 @@
       border-style: solid;
       z-index: 3;
     }
-
+ 
     .hero-photo-inner::before {
       top: -14px; right: -14px;
       border-width: 2px 2px 0 0;
     }
-
+ 
     .hero-photo-inner::after {
       bottom: -14px; left: -14px;
       border-width: 0 0 2px 2px;
     }
-
+ 
     .hero-photo {
       width: 100%;
       height: 520px;
@@ -323,7 +323,7 @@
       display: block;
       filter: grayscale(15%) contrast(1.05);
     }
-
+ 
     /* Floating badge */
     .photo-badge {
       position: absolute;
@@ -334,7 +334,7 @@
       padding: 1rem 1.4rem;
       z-index: 4;
     }
-
+ 
     .photo-badge-num {
       font-family: 'Cormorant Garamond', serif;
       font-size: 2.2rem;
@@ -342,7 +342,7 @@
       line-height: 1;
       display: block;
     }
-
+ 
     .photo-badge-lbl {
       font-size: 0.65rem;
       letter-spacing: 0.12em;
@@ -350,18 +350,18 @@
       display: block;
       margin-top: 0.2rem;
     }
-
+ 
     html[lang="ar"] .photo-badge-lbl { letter-spacing: 0; font-size: 0.78rem; }
-
+ 
     /* ── SHARED SECTION ── */
     section {
       position: relative;
       z-index: 1;
       padding: 8rem 4rem;
     }
-
+ 
     html[lang="ar"] section { text-align: right; }
-
+ 
     .section-label {
       font-size: 0.7rem;
       letter-spacing: 0.3em;
@@ -369,9 +369,9 @@
       color: var(--gold);
       margin-bottom: 0.8rem;
     }
-
+ 
     html[lang="ar"] .section-label { letter-spacing: 0; font-size: 0.85rem; }
-
+ 
     .section-title {
       font-family: 'Cormorant Garamond', serif;
       font-size: clamp(2rem, 3.5vw, 3.2rem);
@@ -380,15 +380,15 @@
       line-height: 1.15;
       margin-bottom: 3.5rem;
     }
-
+ 
     html[lang="ar"] .section-title {
       font-family: 'Noto Naskh Arabic', serif;
       font-size: clamp(1.8rem, 3vw, 2.8rem);
     }
-
+ 
     .section-title em { font-style: italic; }
     html[lang="ar"] .section-title em { font-style: normal; }
-
+ 
     .rule {
       display: block;
       width: 60px;
@@ -396,21 +396,21 @@
       background: var(--gold);
       margin: 1.5rem 0 4rem;
     }
-
+ 
     html[lang="ar"] .rule { margin-left: auto; margin-right: 0; }
-
+ 
     /* ── ABOUT ── */
     #about { background: var(--parchment); }
-
+ 
     .about-grid {
       display: grid;
       grid-template-columns: 1fr 1.4fr;
       gap: 6rem;
       align-items: start;
     }
-
+ 
     .about-stats { display: flex; flex-direction: column; gap: 2.5rem; }
-
+ 
     .stat-number {
       font-family: 'Cormorant Garamond', serif;
       font-size: 4rem;
@@ -418,7 +418,7 @@
       color: var(--gold);
       line-height: 1;
     }
-
+ 
     .stat-label {
       font-size: 0.75rem;
       letter-spacing: 0.15em;
@@ -426,20 +426,20 @@
       color: var(--smoke);
       margin-top: 0.3rem;
     }
-
+ 
     html[lang="ar"] .stat-label { letter-spacing: 0; font-size: 0.9rem; }
-
+ 
     .stat-divider { width: 100%; height: 1px; background: var(--divider); }
-
+ 
     .about-text p {
       font-size: 1rem;
       color: var(--ash);
       line-height: 1.9;
       margin-bottom: 1.5rem;
     }
-
+ 
     .about-contact { margin-top: 2.5rem; display: flex; flex-direction: column; gap: 0.7rem; }
-
+ 
     .contact-item {
       display: flex;
       align-items: center;
@@ -447,32 +447,32 @@
       font-size: 0.9rem;
       color: var(--smoke);
     }
-
+ 
     html[lang="ar"] .contact-item { flex-direction: row-reverse; justify-content: flex-end; }
-
+ 
     .contact-item svg { color: var(--gold); flex-shrink: 0; }
-
+ 
     /* ── EXPERIENCE ── */
     #experience { background: var(--cream); }
-
+ 
     .timeline { display: flex; flex-direction: column; gap: 0; }
-
+ 
     .timeline-item {
       display: grid;
       grid-template-columns: 180px 1px 1fr;
       gap: 0 3rem;
       padding-bottom: 4rem;
     }
-
+ 
     html[lang="ar"] .timeline-item {
       grid-template-columns: 1fr 1px 180px;
     }
-
+ 
     .timeline-item:last-child { padding-bottom: 0; }
-
+ 
     .timeline-date { text-align: right; padding-top: 0.2rem; }
     html[lang="ar"] .timeline-date { text-align: left; order: 3; }
-
+ 
     .timeline-date-range {
       font-family: 'Cormorant Garamond', serif;
       font-size: 1.4rem;
@@ -480,24 +480,24 @@
       color: var(--gold);
       display: block;
     }
-
+ 
     .timeline-date-loc {
       font-size: 0.75rem;
       letter-spacing: 0.08em;
       color: var(--smoke);
       text-transform: uppercase;
     }
-
+ 
     html[lang="ar"] .timeline-date-loc { letter-spacing: 0; }
-
+ 
     .timeline-line {
       display: flex;
       flex-direction: column;
       align-items: center;
     }
-
+ 
     html[lang="ar"] .timeline-line { order: 2; }
-
+ 
     .timeline-dot {
       width: 10px;
       height: 10px;
@@ -506,17 +506,17 @@
       flex-shrink: 0;
       margin-top: 0.4rem;
     }
-
+ 
     .timeline-connector {
       flex: 1;
       width: 1px;
       background: var(--divider);
       margin-top: 0.5rem;
     }
-
+ 
     .timeline-content {}
     html[lang="ar"] .timeline-content { order: 1; text-align: right; }
-
+ 
     .timeline-role {
       font-size: 0.7rem;
       letter-spacing: 0.2em;
@@ -524,9 +524,9 @@
       color: var(--gold);
       margin-bottom: 0.3rem;
     }
-
+ 
     html[lang="ar"] .timeline-role { letter-spacing: 0; font-size: 0.85rem; }
-
+ 
     .timeline-company {
       font-family: 'Cormorant Garamond', serif;
       font-size: 1.8rem;
@@ -534,39 +534,39 @@
       color: var(--ink);
       margin-bottom: 1.2rem;
     }
-
+ 
     html[lang="ar"] .timeline-company {
       font-family: 'Noto Naskh Arabic', serif;
       font-size: 1.5rem;
     }
-
+ 
     .timeline-duties { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
-
+ 
     .timeline-duties li {
       font-size: 0.95rem;
       color: var(--smoke);
       padding-left: 1.2rem;
       position: relative;
     }
-
+ 
     html[lang="ar"] .timeline-duties li {
       padding-left: 0;
       padding-right: 1.2rem;
     }
-
+ 
     .timeline-duties li::before {
       content: '—';
       position: absolute;
       left: 0;
       color: var(--gold);
     }
-
+ 
     html[lang="ar"] .timeline-duties li::before { left: auto; right: 0; }
-
+ 
     /* ── SKILLS ── */
     #skills { background: var(--ink); color: var(--parchment); }
     #skills .section-title { color: var(--parchment); }
-
+ 
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -574,7 +574,7 @@
       background: rgba(200,146,42,0.15);
       border: 1px solid rgba(200,146,42,0.15);
     }
-
+ 
     .skill-card {
       background: var(--ink);
       padding: 2.5rem 2rem;
@@ -584,42 +584,42 @@
       transition: background 0.25s;
       cursor: default;
     }
-
+ 
     .skill-card:hover { background: var(--ash); }
-
+ 
     .skill-icon { font-size: 1.8rem; }
-
+ 
     .skill-name {
       font-family: 'Cormorant Garamond', serif;
       font-size: 1.3rem;
       font-weight: 400;
       color: var(--parchment);
     }
-
+ 
     html[lang="ar"] .skill-name {
       font-family: 'Noto Naskh Arabic', serif;
       font-size: 1.1rem;
     }
-
+ 
     .skill-desc { font-size: 0.83rem; color: rgba(245,240,232,0.5); line-height: 1.6; }
-
+ 
     /* ── CERTIFICATES ── */
     #certificates { background: var(--parchment); }
-
+ 
     .certs-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5rem; }
-
+ 
     .cert-card {
       background: var(--cream);
       border: 1px solid var(--divider);
       overflow: hidden;
       transition: box-shadow 0.25s, transform 0.25s;
     }
-
+ 
     .cert-card:hover {
       box-shadow: 0 20px 50px rgba(200,146,42,0.12);
       transform: translateY(-3px);
     }
-
+ 
     .cert-header {
       padding: 1.5rem 2rem;
       border-bottom: 1px solid var(--divider);
@@ -627,18 +627,18 @@
       justify-content: space-between;
       align-items: center;
     }
-
+ 
     html[lang="ar"] .cert-header { flex-direction: row-reverse; }
-
+ 
     .cert-title {
       font-family: 'Cormorant Garamond', serif;
       font-size: 1.2rem;
       font-weight: 400;
       color: var(--ink);
     }
-
+ 
     html[lang="ar"] .cert-title { font-family: 'Noto Naskh Arabic', serif; font-size: 1.05rem; }
-
+ 
     .cert-badge {
       font-size: 0.65rem;
       letter-spacing: 0.12em;
@@ -648,14 +648,14 @@
       padding: 0.3rem 0.7rem;
       white-space: nowrap;
     }
-
+ 
     html[lang="ar"] .cert-badge { letter-spacing: 0; font-size: 0.8rem; }
-
+ 
     .cert-frame { width: 100%; height: 360px; border: none; display: block; }
-
+ 
     /* ── EDUCATION ── */
     #education { background: var(--cream); }
-
+ 
     .edu-card {
       display: flex;
       gap: 4rem;
@@ -664,9 +664,9 @@
       border: 1px solid var(--divider);
       max-width: 680px;
     }
-
+ 
     html[lang="ar"] .edu-card { flex-direction: row-reverse; max-width: 100%; }
-
+ 
     .edu-year {
       font-family: 'Cormorant Garamond', serif;
       font-size: 3rem;
@@ -675,7 +675,7 @@
       line-height: 1;
       white-space: nowrap;
     }
-
+ 
     .edu-degree {
       font-family: 'Cormorant Garamond', serif;
       font-size: 1.45rem;
@@ -683,33 +683,33 @@
       color: var(--ink);
       margin-bottom: 0.4rem;
     }
-
+ 
     html[lang="ar"] .edu-degree { font-family: 'Noto Naskh Arabic', serif; font-size: 1.25rem; }
-
+ 
     .edu-school { font-size: 0.85rem; color: var(--smoke); }
-
+ 
     .lang-row { display: flex; gap: 3rem; margin-top: 1rem; }
     html[lang="ar"] .lang-row { flex-direction: row-reverse; justify-content: flex-end; }
-
+ 
     .lang-item { display: flex; align-items: center; gap: 1rem; }
     html[lang="ar"] .lang-item { flex-direction: row-reverse; }
-
+ 
     .lang-name {
       font-family: 'Cormorant Garamond', serif;
       font-size: 1.5rem;
       font-weight: 400;
       color: var(--ink);
     }
-
+ 
     html[lang="ar"] .lang-name { font-family: 'Noto Naskh Arabic', serif; font-size: 1.3rem; }
-
+ 
     .lang-level { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--smoke); }
     html[lang="ar"] .lang-level { letter-spacing: 0; font-size: 0.85rem; }
-
+ 
     .lang-dots { display: flex; gap: 4px; }
     .lang-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--divider); }
     .lang-dot.filled { background: var(--gold); }
-
+ 
     /* ── FOOTER ── */
     footer {
       background: var(--ash);
@@ -719,21 +719,21 @@
       justify-content: space-between;
       align-items: center;
     }
-
+ 
     html[lang="ar"] footer { flex-direction: row-reverse; }
-
+ 
     .footer-name {
       font-family: 'Cormorant Garamond', serif;
       font-size: 1.2rem;
       font-weight: 300;
       letter-spacing: 0.05em;
     }
-
+ 
     html[lang="ar"] .footer-name { font-family: 'Noto Naskh Arabic', serif; letter-spacing: 0; }
-
+ 
     .footer-links { display: flex; gap: 2rem; list-style: none; }
     html[lang="ar"] .footer-links { flex-direction: row-reverse; }
-
+ 
     .footer-links a {
       font-size: 0.78rem;
       letter-spacing: 0.1em;
@@ -742,12 +742,12 @@
       text-decoration: none;
       transition: color 0.2s;
     }
-
+ 
     html[lang="ar"] .footer-links a { letter-spacing: 0; font-size: 0.9rem; text-transform: none; }
     .footer-links a:hover { color: var(--gold); }
-
+ 
     .footer-copy { font-size: 0.75rem; color: rgba(245,240,232,0.3); }
-
+ 
     /* ── SCROLL REVEAL ── */
     .reveal {
       opacity: 0;
@@ -755,7 +755,7 @@
       transition: opacity 0.7s ease, transform 0.7s ease;
     }
     .reveal.visible { opacity: 1; transform: translateY(0); }
-
+ 
     /* ── DECORATIVE STEAM ── */
     .steam-wrap {
       position: absolute;
@@ -767,23 +767,23 @@
       gap: 1.5rem;
       opacity: 0.18;
     }
-
+ 
     .steam {
       width: 3px;
       background: linear-gradient(to top, var(--gold), transparent);
       border-radius: 4px;
       animation: steam 3s ease-in-out infinite;
     }
-
+ 
     .steam:nth-child(1) { height: 80px; animation-delay: 0s; }
     .steam:nth-child(2) { height: 120px; animation-delay: 0.6s; }
     .steam:nth-child(3) { height: 60px; animation-delay: 1.2s; }
-
+ 
     @keyframes steam {
       0%, 100% { transform: translateY(0) scaleX(1); opacity: 0.6; }
       50% { transform: translateY(-15px) scaleX(1.5); opacity: 0.2; }
     }
-
+ 
     /* ── RESPONSIVE ── */
     @media (max-width: 900px) {
       nav { padding: 1.2rem 1.5rem; }
@@ -815,7 +815,7 @@
       html[lang="ar"] .lang-item { flex-direction: row; }
       html[lang="ar"] .lang-row { flex-direction: row; justify-content: center; }
     }
-
+ 
     @media (max-width: 600px) {
       .skills-grid { grid-template-columns: 1fr; }
       .lang-row { flex-direction: column; gap: 1.5rem; }
@@ -823,13 +823,13 @@
   </style>
 </head>
 <body>
-
+ 
   <!-- LANG TOGGLE -->
   <div class="lang-toggle">
     <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
     <button class="lang-btn" id="btn-ar" onclick="setLang('ar')">عر</button>
   </div>
-
+ 
   <!-- NAV -->
   <nav>
     <a href="#" class="nav-logo" data-en="M. Abo Senna" data-ar="م. أبو سنة">M. Abo Senna</a>
@@ -841,7 +841,7 @@
       <li><a href="#education"    data-en="Education"    data-ar="التعليم">Education</a></li>
     </ul>
   </nav>
-
+ 
   <!-- HERO -->
   <section class="hero" id="home">
     <div class="hero-bg"></div>
@@ -850,31 +850,31 @@
       <div class="steam"></div>
       <div class="steam"></div>
     </div>
-
+ 
     <div class="hero-content">
       <div class="hero-eyebrow"
            data-en="Demi Chef · International Hospitality"
            data-ar="ديمي شيف · الضيافة الدولية">
         Demi Chef · International Hospitality
       </div>
-
+ 
       <h1 class="hero-name">
         <span data-en="Mohsen<br/><em>Abo Senna</em>" data-ar="محسن أحمد<br/><em>أبو سنة</em>">Mohsen<br/><em>Abo Senna</em></span>
       </h1>
-
+ 
       <p class="hero-sub"
-         data-en="Seven years of fire, precision, and flavour — from the broiler to the grill, from mise en place to plated perfection in Egypt's finest hotel kitchens."
-         data-ar="سبع سنوات من النار والدقة والنكهة — من الشواية إلى الجريل، من الميز أون بلاس إلى الطبق المثالي في أرقى مطابخ فنادق مصر.">
-        Seven years of fire, precision, and flavour — from the broiler to the grill, from mise en place to plated perfection in Egypt's finest hotel kitchens.
+         data-en="Six years of fire, precision, and flavour — from the broiler to the grill, from mise en place to plated perfection in Egypt's finest hotel kitchens."
+         data-ar="ست سنوات من النار والدقة والنكهة — من الشواية إلى الجريل، من الميز أون بلاس إلى الطبق المثالي في أرقى مطابخ فنادق مصر.">
+        Six years of fire, precision, and flavour — from the broiler to the grill, from mise en place to plated perfection in Egypt's finest hotel kitchens.
       </p>
-
+ 
       <a href="#about" class="hero-cta"
          data-en="Explore My Story" data-ar="اعرف قصتي">
         Explore My Story
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
       </a>
     </div>
-
+ 
     <!-- CHEF PHOTO -->
     <div class="hero-photo-wrap reveal">
       <div class="hero-photo-frame">
@@ -887,7 +887,7 @@
           />
         </div>
         <div class="photo-badge">
-          <span class="photo-badge-num">7+</span>
+          <span class="photo-badge-num">6+</span>
           <span class="photo-badge-lbl"
                 data-en="Years of Mastery"
                 data-ar="سنوات خبرة">Years of Mastery</span>
@@ -895,15 +895,15 @@
       </div>
     </div>
   </section>
-
+ 
   <!-- ABOUT -->
   <section id="about">
     <div class="about-grid">
       <div class="about-stats reveal">
         <div class="section-label" data-en="At a Glance" data-ar="نظرة سريعة">At a Glance</div>
-
+ 
         <div class="stat-item">
-          <div class="stat-number">7</div>
+          <div class="stat-number">6</div>
           <div class="stat-label" data-en="Years of Experience" data-ar="سنوات خبرة">Years of Experience</div>
         </div>
         <div class="stat-divider"></div>
@@ -917,7 +917,7 @@
           <div class="stat-label" data-en="Hot Kitchen Stations Mastered" data-ar="محطات مطبخ ساخن متقنة">Hot Kitchen Stations Mastered</div>
         </div>
         <div class="stat-divider"></div>
-
+ 
         <div class="about-contact">
           <div class="contact-item">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
@@ -933,7 +933,7 @@
           </div>
         </div>
       </div>
-
+ 
       <div class="about-text reveal" style="transition-delay:0.15s">
         <div class="section-label" data-en="Who I Am" data-ar="من أنا">Who I Am</div>
         <h2 class="section-title"
@@ -941,9 +941,9 @@
             data-ar="صياغة النكهة<br/><em>بانضباط واحتراف.</em>">
           Crafting flavour<br/><em>with discipline.</em>
         </h2>
-        <p data-en="I am a results-driven Demi Chef with over seven years of hands-on experience in high-volume kitchens across Egypt's international hospitality scene. My foundation was built on the demanding pace of à la carte and buffet services, where speed and precision are non-negotiable."
-           data-ar="أنا ديمي شيف متحفز ومتمكن، أمتلك أكثر من سبع سنوات من الخبرة العملية في مطابخ الفنادق الدولية عالية الإنتاجية في مصر. بُنيت خبرتي على وتيرة العمل المكثفة في خدمات الآلا كارت والبوفيه، حيث السرعة والدقة ضرورتان لا تقبلان التنازل.">
-          I am a results-driven Demi Chef with over seven years of hands-on experience in high-volume kitchens across Egypt's international hospitality scene. My foundation was built on the demanding pace of à la carte and buffet services, where speed and precision are non-negotiable.
+        <p data-en="I am a results-driven Demi Chef with over six years of hands-on experience in high-volume kitchens across Egypt's international hospitality scene. My foundation was built on the demanding pace of à la carte and buffet services, where speed and precision are non-negotiable."
+           data-ar="أنا ديمي شيف متحفز ومتمكن، أمتلك أكثر من ست سنوات من الخبرة العملية في مطابخ الفنادق الدولية عالية الإنتاجية في مصر. بُنيت خبرتي على وتيرة العمل المكثفة في خدمات الآلا كارت والبوفيه، حيث السرعة والدقة ضرورتان لا تقبلان التنازل.">
+          I am a results-driven Demi Chef with over six years of hands-on experience in high-volume kitchens across Egypt's international hospitality scene. My foundation was built on the demanding pace of à la carte and buffet services, where speed and precision are non-negotiable.
         </p>
         <p data-en="Certified through the Institute of Tourism and Hotels, I hold a deep command of hot kitchen operations — managing multiple stations simultaneously while upholding the strictest HACCP food safety standards. From oriental pastries to grilled proteins, every dish reflects consistency and care."
            data-ar="خريج معهد السياحة والفنادق، أمتلك إلماماً عميقاً بعمليات المطبخ الساخن — إدارة محطات متعددة في آنٍ واحد مع الالتزام بأعلى معايير سلامة الغذاء وفق نظام HACCP. من المعجنات الشرقية إلى البروتينات المشوية، كل طبق يعكس الاتساق والاهتمام.">
@@ -956,7 +956,7 @@
       </div>
     </div>
   </section>
-
+ 
   <!-- EXPERIENCE -->
   <section id="experience">
     <div class="section-label reveal" data-en="Career Path" data-ar="المسيرة المهنية">Career Path</div>
@@ -965,11 +965,11 @@
         data-ar="أماكن <em>عملي.</em>">
       Where I've <em>worked.</em>
     </h2>
-
+ 
     <div class="timeline">
       <div class="timeline-item reveal">
         <div class="timeline-date">
-          <span class="timeline-date-range">2022<br/>— Now</span>
+          <span class="timeline-date-range">2022<br/>— 2024</span>
           <div class="timeline-date-loc" data-en="Ras El-Bar City" data-ar="مدينة رأس البر">Ras El-Bar City</div>
         </div>
         <div class="timeline-line">
@@ -1003,7 +1003,7 @@
           </ul>
         </div>
       </div>
-
+ 
       <div class="timeline-item reveal" style="transition-delay:0.1s">
         <div class="timeline-date">
           <span class="timeline-date-range">2019<br/>— 2022</span>
@@ -1038,7 +1038,7 @@
       </div>
     </div>
   </section>
-
+ 
   <!-- SKILLS -->
   <section id="skills">
     <div class="section-label reveal" data-en="Expertise" data-ar="التخصص">Expertise</div>
@@ -1047,7 +1047,7 @@
         data-ar="أدواتي <em>المهنية.</em>">
       My culinary <em>toolkit.</em>
     </h2>
-
+ 
     <div class="skills-grid reveal" style="transition-delay:0.1s">
       <div class="skill-card">
         <div class="skill-icon">🔥</div>
@@ -1132,7 +1132,7 @@
       </div>
     </div>
   </section>
-
+ 
   <!-- CERTIFICATES -->
   <section id="certificates">
     <div class="section-label reveal" data-en="Recognition" data-ar="التقدير">Recognition</div>
@@ -1141,7 +1141,7 @@
         data-ar="الشهادات <em>والتدريب.</em>">
       Certificates & <em>Training.</em>
     </h2>
-
+ 
     <div class="certs-grid">
       <div class="cert-card reveal">
         <div class="cert-header">
@@ -1157,7 +1157,7 @@
           allow="autoplay"
           title="Steigenberger Hotel Certificate"></iframe>
       </div>
-
+ 
       <div class="cert-card reveal" style="transition-delay:0.12s">
         <div class="cert-header">
           <div class="cert-title"
@@ -1174,7 +1174,7 @@
       </div>
     </div>
   </section>
-
+ 
   <!-- EDUCATION + LANGUAGES -->
   <section id="education">
     <div class="section-label reveal" data-en="Formation" data-ar="التكوين">Formation</div>
@@ -1183,7 +1183,7 @@
         data-ar="التعليم <em>واللغات.</em>">
       Education & <em>Languages.</em>
     </h2>
-
+ 
     <div class="edu-card reveal">
       <div class="edu-year">2020<br/>– 22</div>
       <div>
@@ -1199,11 +1199,11 @@
         </div>
       </div>
     </div>
-
+ 
     <div class="rule reveal"></div>
-
+ 
     <div class="section-label reveal" data-en="Languages" data-ar="اللغات">Languages</div>
-
+ 
     <div class="lang-row reveal" style="transition-delay:0.1s">
       <div class="lang-item">
         <div>
@@ -1233,7 +1233,7 @@
       </div>
     </div>
   </section>
-
+ 
   <!-- FOOTER -->
   <footer>
     <div class="footer-name"
@@ -1253,29 +1253,29 @@
       © 2025 · Demi Chef
     </span>
   </footer>
-
+ 
   <script>
     /* ── LANGUAGE SWITCHER ── */
     function setLang(lang) {
       const html = document.documentElement;
       html.setAttribute('lang', lang);
       html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
-
+ 
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
       document.getElementById('btn-ar').classList.toggle('active', lang === 'ar');
-
+ 
       document.querySelectorAll('[data-en][data-ar]').forEach(el => {
         const val = el.getAttribute('data-' + lang);
         if (val !== null) el.innerHTML = val;
       });
-
+ 
       localStorage.setItem('portfolio-lang', lang);
     }
-
+ 
     // Restore saved preference
     const saved = localStorage.getItem('portfolio-lang');
     if (saved && saved !== 'en') setLang(saved);
-
+ 
     /* ── SCROLL REVEAL ── */
     const revealEls = document.querySelectorAll('.reveal');
     const obs = new IntersectionObserver(entries => {
